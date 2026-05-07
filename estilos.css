@@ -1,0 +1,85 @@
+body {
+    background-color: #b97bc3; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.contenedor-pastel {
+    background-color: #e2dfeb;
+    border: 2px solid #d7a7e0; 
+    border-radius: 20px; 
+    padding: 30px;
+    width: 420px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+}
+
+h1 {
+    color: #7b1fa2;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.fila {
+    display: flex;
+    flex-direction: column; 
+    margin-bottom: 15px;
+}
+
+.fila label {
+    font-weight: bold;
+    color: #6a1b9a;
+    margin-bottom: 5px;
+}
+
+.fila input, .fila select {
+    border: 2px solid #e1bee7;
+    border-radius: 10px;
+    padding: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.fila input:focus {
+    border-color: #ba68c8;
+    box-shadow: 0 0 8px #e1bee7;
+}
+
+.opciones label {
+    display: block;
+    margin-bottom: 10px;
+    color: #4a148c;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.acciones {
+    text-align: center;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.btn-registrar {
+    background-color: #ce93d8;
+    color: white;
+}
+
+.btn-registrar:hover {
+    background-color: #ba68c8;
+    transform: scale(1.05); 
+}
+
+.btn-cancelar:hover {
+    background-color: #e15d5d; 
+    transform: scale(1.05);
+}
